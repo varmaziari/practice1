@@ -1,0 +1,11 @@
+div{
+    background-color: rgba(255, 255, 255, 0.767);
+    padding: 1em;
+}
+li{
+    font-weight: bold;
+    font-size: large;
+}
+p{
+    font-size: 1em;
+}
