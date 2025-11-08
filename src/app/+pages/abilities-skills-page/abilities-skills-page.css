@@ -1,0 +1,10 @@
+li{
+    padding: 1em;
+}
+input{
+    background-color: rgb(87, 87, 87);
+    color: white;
+    width: 2.5em;
+    border-radius: 0.25em;
+    margin-right: 1em;
+}
