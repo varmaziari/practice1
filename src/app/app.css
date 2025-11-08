@@ -2,7 +2,7 @@ nav{
     display: flex;
     background-color: #3C1A5B;
     gap: 2em;
-    padding: 0.75em;
+    padding: 1em;
 }
 nav a{
     text-decoration: none;
@@ -13,4 +13,9 @@ nav a:hover{
     background-color: #FFF748;
     color: black;
     border-radius: 0.2em;
+}
+section{
+    background-color: #F4EFEA;
+    margin-top: -1em;
+    min-height: 50vh;
 }

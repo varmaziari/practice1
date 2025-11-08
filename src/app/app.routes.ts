@@ -12,5 +12,7 @@ export const routes: Routes = [
     { path: 'Interests', component: InterestsPage },
     { path: 'Entertainments', component: EntertainmentsPage },
     { path: 'AbilitiesSkills', component: AbilitiesSkillsPage },
-    { path: 'Sports', component: SportsPage }
+    { path: 'Sports', component: SportsPage },
+    { path: '', redirectTo: '/Home', pathMatch: 'full' },
+    { path: '**', redirectTo: '/Home' }
 ];
