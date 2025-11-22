@@ -1,21 +1,7 @@
-nav{
-    display: flex;
+.footer{
     background-color: #3C1A5B;
-    gap: 2em;
-    padding: 1em;
-}
-nav a{
-    text-decoration: none;
     color: white;
+    text-align: center;
     padding: 0.5em;
-}
-nav a:hover{
-    background-color: #FFF748;
-    color: black;
-    border-radius: 0.2em;
-}
-section{
-    background-color: #F4EFEA;
-    margin-top: -1em;
-    min-height: 90vh;
+    font-size: 1.3em;
 }

@@ -3,3 +3,10 @@ body{
     margin: 0;
     direction: rtl;
 }
+@font-face {
+    font-family: Persian;
+    src: url('/fonts/persianFont.woff2');
+}
+*{
+    font-family: Persian;
+}

@@ -5,14 +5,22 @@ import { InterestsPage } from './+pages/interests-page/interests-page';
 import { EntertainmentsPage } from './+pages/entertainments-page/entertainments-page';
 import { AbilitiesSkillsPage } from './+pages/abilities-skills-page/abilities-skills-page';
 import { SportsPage } from './+pages/sports-page/sports-page';
+import { TemplatePage } from './+pages/template-page/template-page';
+import { LoginPage } from './+pages/login-page/login-page';
 
 export const routes: Routes = [
-    { path: 'Home', component: HomePage },
-    { path: 'AboutMe', component: AboutMePage },
-    { path: 'Interests', component: InterestsPage },
-    { path: 'Entertainments', component: EntertainmentsPage },
-    { path: 'AbilitiesSkills', component: AbilitiesSkillsPage },
-    { path: 'Sports', component: SportsPage },
-    { path: '', redirectTo: '/Home', pathMatch: 'full' },
-    { path: '**', redirectTo: '/Home' }
+    {path:'TemplatePublic', component:TemplatePage, children:[
+        { path: 'Home', component: HomePage },
+        { path: 'AboutMe', component: AboutMePage },
+        { path: 'Interests', component: InterestsPage },
+        { path: 'Entertainments', component: EntertainmentsPage },
+        { path: 'AbilitiesSkills', component: AbilitiesSkillsPage },
+        { path: 'Sports', component: SportsPage },
+        {path:'login', component:LoginPage},
+        { path: '', redirectTo: 'Home', pathMatch:'prefix' },
+        { path: '**', redirectTo: 'Home' },
+    ]},
+    {path:'', redirectTo:'TemplatePublic', pathMatch:'full'},
+    {path:'**',redirectTo:'TemplatePubmlic'}
+    
 ];
