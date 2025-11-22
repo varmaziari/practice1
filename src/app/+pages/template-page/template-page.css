@@ -22,3 +22,10 @@ section{
 .reverse{
     flex: 1 1 auto;
 }
+.footer{
+    background-color: #3C1A5B;
+    color: white;
+    text-align: center;
+    padding: 0.5em;
+    font-size: 1.3em;
+}

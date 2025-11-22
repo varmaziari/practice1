@@ -7,6 +7,7 @@ import { AbilitiesSkillsPage } from './+pages/abilities-skills-page/abilities-sk
 import { SportsPage } from './+pages/sports-page/sports-page';
 import { TemplatePage } from './+pages/template-page/template-page';
 import { LoginPage } from './+pages/login-page/login-page';
+import { PrivateTemplate } from './+pages/+private/private-template/private-template';
 
 export const routes: Routes = [
     {path:'TemplatePublic', component:TemplatePage, children:[
@@ -20,6 +21,7 @@ export const routes: Routes = [
         { path: '', redirectTo: 'Home', pathMatch:'prefix' },
         { path: '**', redirectTo: 'Home' },
     ]},
+    {path:'private', component:PrivateTemplate},
     {path:'', redirectTo:'TemplatePublic', pathMatch:'full'},
     {path:'**',redirectTo:'TemplatePubmlic'}
     
