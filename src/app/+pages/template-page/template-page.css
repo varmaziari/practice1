@@ -14,7 +14,7 @@ nav a:hover{
     color: black;
     border-radius: 0.2em;
 }
-section{
+section:not(:last-child){
     background-color: #F4EFEA;
     margin-top: -1em;
     min-height: 80vh;
@@ -26,6 +26,6 @@ section{
     background-color: #3C1A5B;
     color: white;
     text-align: center;
-    padding: 0.5em;
+    padding: 1.2em;
     font-size: 1.3em;
 }

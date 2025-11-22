@@ -1,1 +1,12 @@
-<p>private-template works!</p>
+<section class="layout">
+    <section class="menu">
+        <a routerLink="short">اهداف کوتاه مدت </a>
+        <a routerLink="medium">اهداف میان مدت </a>
+        <a routerLink="long">اهداف بلند مدت</a>
+        <a routerLink="dailymemories">خاطرات روزانه</a>
+        <a routerLink="notes">یادداشت ها</a>
+    </section>
+    <section class="content">
+        <router-outlet></router-outlet>
+    </section>
+</section>
