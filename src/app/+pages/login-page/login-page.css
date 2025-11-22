@@ -1,0 +1,58 @@
+:host{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+
+}
+.login{
+    background-color: rgb(255, 255, 255);
+    padding: 1em;
+    min-width: 350px;
+    box-shadow:-11px 12px 8px 0px rgba(153, 153, 153, 0.33);
+}
+div:not(:first-child){
+    margin: 1em;
+}
+
+input[type=text], input[type=password]{
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0.5em 0;
+    padding: 0.5em;
+}
+button{
+    background-color: #3C1A5B;
+    color: white;
+    text-align: center;
+    width: 50%;
+    padding: 0.5em;
+    margin: 0.2em 5em;
+    border-radius: 0.3em;
+    cursor:pointer;
+    box-shadow:-9px 14px 13px -4px rgba(152, 90, 160, 0.1);
+}
+button[disabled]{
+    background-color: rgb(162, 154, 154);
+}
+button[disabled]:hover{
+    cursor: not-allowed;
+}
+.message{
+    background-color: rgb(221, 92, 92);
+    color: white;
+    text-align: center;
+    padding: 0.5em;
+}
+.title{
+    box-sizing: border-box;
+    background-color: #7344a0;
+    color: white;
+    width: 100%;
+    padding: 0.3em;
+    text-align: center;
+}
+.subtitle{
+    color: rgb(207, 87, 87);
+    font-size: smaller;
+}

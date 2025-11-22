@@ -1,1 +1,31 @@
-
+<section class="login">
+    <div class="title">
+        <label>فرم ورود</label>
+    </div>
+    <div>
+        <label for="username">نام کاربری</label>
+        <input #un="ngModel" [(ngModel)]="username" id="username" type="text" placeholder="نام کاربری">
+        @if (un.touched && username=='') {
+            <label class="subtitle">الزامی است</label>
+        }
+    </div>
+    <div>
+        <label for="password">رمز عبور</label>
+        <input [(ngModel)]="password" id="password" type="password" placeholder="رمز عبور ">
+        @if (un.touched && password=='') {
+            <label class="subtitle">الزامی است</label>
+        }
+    </div>
+    <div>
+        <input [(ngModel)]="remember" id="checkbox" type="checkbox">
+        <label for="checkbox">من را به خاطر بسپار</label>
+    </div>
+    <div>
+        <button [disabled]="username=='' || password==''" (click)="check()">ورود</button>
+    </div>
+    @if (message!='') {
+        <div class="message">
+            {{message}}
+        </div>
+    }
+</section>
