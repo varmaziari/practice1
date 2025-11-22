@@ -51,6 +51,7 @@ button[disabled]:hover{
     width: 100%;
     padding: 0.3em;
     text-align: center;
+    border-radius: 0.2em;
 }
 .subtitle{
     color: rgb(207, 87, 87);

@@ -1,0 +1,28 @@
+.memory{
+    background-color: #7339aa;
+    color: white;
+    min-height: 5vh;
+    text-align: center;
+    padding: 1em;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+textarea{
+    padding: 1em;
+    margin: 1em;
+    width: 500px;
+    height: 250px;
+    border-radius: 0.3em;
+}
+button{
+    width: 10em;
+    padding: 1em;
+    margin: 0 1em;
+    border: none;
+    border-radius: 0.4em;
+}
+button:hover{
+    cursor:pointer;
+    background-color: #7339aa;
+    color: white;
+}
